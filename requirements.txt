@@ -1,0 +1,12 @@
+streamlit
+nltk
+scikit-learn
+transformers
+torch
+datasets
+pandas
+rouge-score
+gensim
+matplotlib
+seaborn
+joblib

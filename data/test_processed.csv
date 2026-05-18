@@ -1,0 +1,282 @@
+id,dialogue,summary,dialogue_clean,summary_clean,dialogue_processed,summary_processed
+289,"Alice: Good morning everyone. Let's start the weekly sync.
+Bob: Morning! I finished the login module yesterday.
+Alice: Great. Sara, how's the dashboard coming along?
+Sara: It's about 80% done. I need to fix a bug in the charts.
+Alice: Bob, can you review Sara's code by end of day?
+Bob: Sure, I'll do that this afternoon.
+Alice: Sara, please send the updated mockups to the team by tomorrow.
+Sara: Will do. I'll also document the API changes.
+Alice: Perfect. Let's meet again Friday to review progress.",Bob completed login module. Sara is 80% done with dashboard. Bob will review Sara's code by end of day. Sara will send mockups tomorrow and document API changes. Next meeting on Friday.,alice good morning everyone let s start the weekly sync bob morning i finished the login module yesterday alice great sara how s the dashboard coming along sara it s about 80 done i need to fix a bug in the charts alice bob can you review sara s code by end of day bob sure i ll do that this afternoon alice sara please send the updated mockups to the team by tomorrow sara will do i ll also document the api changes alice perfect let s meet again friday to review progress,bob completed login module sara is 80 done with dashboard bob will review sara s code by end of day sara will send mockups tomorrow and document api changes next meeting on friday,alice good morning everyone let start weekly sync bob morning finished login module yesterday alice great sara dashboard coming along sara 80 done need fix bug chart alice bob review sara code end day bob sure afternoon alice sara please send updated mockups team tomorrow sara also document api change alice perfect let meet friday review progress,bob completed login module sara 80 done dashboard bob review sara code end day sara send mockups tomorrow document api change next meeting friday
+290,"Director: Product roadmap review for next quarter.
+PM: We have three main features planned.
+Director: What's the priority order?
+PM: First is the mobile app, then analytics dashboard, then API v2.
+Director: When does mobile app development start?
+PM: Next Monday. Estimated 6 weeks to complete.
+Director: PM, please share the detailed timeline with all teams by Thursday.
+PM: I'll also schedule kickoff meetings for each feature.
+Director: Good. Let's review progress every two weeks.","Q3 product roadmap: mobile app (starting Monday, 6 weeks), analytics dashboard, then API v2. PM will share detailed timeline with all teams by Thursday and schedule kickoff meetings. Bi-weekly progress reviews.",director product roadmap review for next quarter pm we have three main features planned director what s the priority order pm first is the mobile app then analytics dashboard then api v2 director when does mobile app development start pm next monday estimated 6 weeks to complete director pm please share the detailed timeline with all teams by thursday pm i ll also schedule kickoff meetings for each feature director good let s review progress every two weeks,q3 product roadmap mobile app starting monday 6 weeks analytics dashboard then api v2 pm will share detailed timeline with all teams by thursday and schedule kickoff meetings bi weekly progress reviews,director product roadmap review next quarter pm three main feature planned director priority order pm first mobile app analytics dashboard api v2 director mobile app development start pm next monday estimated week complete director pm please share detailed timeline team thursday pm also schedule kickoff meeting feature director good let review progress every two week,q3 product roadmap mobile app starting monday week analytics dashboard api v2 pm share detailed timeline team thursday schedule kickoff meeting bi weekly progress review
+291,"PM: Sprint planning for Sprint 12. We have 40 story points.
+Dev1: I can take the payment integration — 13 points.
+Dev2: I'll handle the notification system, 8 points.
+PM: Who can take the reporting module?
+Dev1: I can do it after payment integration, done by Friday.
+PM: Dev2, please also fix the login bug — 5 points.
+Dev2: Sure, I'll start with the bug fix tomorrow morning.","Sprint 12 planning with 40 story points. Dev1 takes payment integration (13pts) and reporting module. Dev2 handles notification system (8pts) and login bug fix (5pts, starting tomorrow).",pm sprint planning for sprint 12 we have 40 story points dev1 i can take the payment integration 13 points dev2 i ll handle the notification system 8 points pm who can take the reporting module dev1 i can do it after payment integration done by friday pm dev2 please also fix the login bug 5 points dev2 sure i ll start with the bug fix tomorrow morning,sprint 12 planning with 40 story points dev1 takes payment integration 13pts and reporting module dev2 handles notification system 8pts and login bug fix 5pts starting tomorrow,pm sprint planning sprint 12 40 story point dev1 take payment integration 13 point dev2 handle notification system point pm take reporting module dev1 payment integration done friday pm dev2 please also fix login bug point dev2 sure start bug fix tomorrow morning,sprint 12 planning 40 story point dev1 take payment integration 13pts reporting module dev2 handle notification system 8pts login bug fix 5pts starting tomorrow
+292,"HR: Annual performance review process starts next week.
+Employee1: What's the deadline for self-assessments?
+HR: Please submit your self-assessment by next Friday.
+Employee2: Will managers have access before we submit?
+HR: No, managers see them only after submission.
+Employee1: How long does the review process take?
+HR: About two weeks. Final feedback by end of month.
+HR: Managers, please complete your reviews by the 25th.",Annual performance reviews start next week. Employees submit self-assessments by Friday with project highlights. Managers complete reviews by the 25th. Process takes two weeks with final feedback by end of month.,hr annual performance review process starts next week employee1 what s the deadline for self assessments hr please submit your self assessment by next friday employee2 will managers have access before we submit hr no managers see them only after submission employee1 how long does the review process take hr about two weeks final feedback by end of month hr managers please complete your reviews by the 25th,annual performance reviews start next week employees submit self assessments by friday with project highlights managers complete reviews by the 25th process takes two weeks with final feedback by end of month,hr annual performance review process start next week employee1 deadline self assessment hr please submit self assessment next friday employee2 manager access submit hr manager see submission employee1 long review process take hr two week final feedback end month hr manager please complete review 25th,annual performance review start next week employee submit self assessment friday project highlight manager complete review 25th process take two week final feedback end month
+293,"Director: Product roadmap review for next quarter.
+PM: We have three main features planned.
+Director: What's the priority order?
+PM: First is the mobile app, then analytics dashboard, then API v2.
+Director: When does mobile app development start?
+PM: Next Monday. Estimated 6 weeks to complete.
+Director: PM, please share the detailed timeline with all teams by Thursday.
+PM: I'll also schedule kickoff meetings for each feature.
+Director: Good. Let's review progress every two weeks.","Q3 product roadmap: mobile app (starting Monday, 6 weeks), analytics dashboard, then API v2. PM will share detailed timeline with all teams by Thursday and schedule kickoff meetings. Bi-weekly progress reviews.",director product roadmap review for next quarter pm we have three main features planned director what s the priority order pm first is the mobile app then analytics dashboard then api v2 director when does mobile app development start pm next monday estimated 6 weeks to complete director pm please share the detailed timeline with all teams by thursday pm i ll also schedule kickoff meetings for each feature director good let s review progress every two weeks,q3 product roadmap mobile app starting monday 6 weeks analytics dashboard then api v2 pm will share detailed timeline with all teams by thursday and schedule kickoff meetings bi weekly progress reviews,director product roadmap review next quarter pm three main feature planned director priority order pm first mobile app analytics dashboard api v2 director mobile app development start pm next monday estimated week complete director pm please share detailed timeline team thursday pm also schedule kickoff meeting feature director good let review progress every two week,q3 product roadmap mobile app starting monday week analytics dashboard api v2 pm share detailed timeline team thursday schedule kickoff meeting bi weekly progress review
+294,"Manager: We need to discuss the Q3 launch timeline.
+Dev: The backend API is ready. We just need frontend integration.
+Designer: I'll complete the UI components by Wednesday.
+Manager: Good. QA team needs to start testing by Thursday.
+QA: We'll need the staging environment set up first.
+Dev: I'll set up staging by Tuesday evening.
+Manager: Dev, please send deployment docs to QA by Wednesday.
+Dev: Got it. I'll also prepare the rollback plan.
+Manager: Let's aim for a Friday release then.",Q3 launch planning. Backend API ready. Designer completes UI by Wednesday. Dev sets up staging by Tuesday and sends deployment docs by Wednesday. QA starts Thursday. Target release Friday.,manager we need to discuss the q3 launch timeline dev the backend api is ready we just need frontend integration designer i ll complete the ui components by wednesday manager good qa team needs to start testing by thursday qa we ll need the staging environment set up first dev i ll set up staging by tuesday evening manager dev please send deployment docs to qa by wednesday dev got it i ll also prepare the rollback plan manager let s aim for a friday release then,q3 launch planning backend api ready designer completes ui by wednesday dev sets up staging by tuesday and sends deployment docs by wednesday qa starts thursday target release friday,manager need discus q3 launch timeline dev backend api ready need frontend integration designer complete ui component wednesday manager good qa team need start testing thursday qa need staging environment set first dev set staging tuesday evening manager dev please send deployment doc qa wednesday dev got also prepare rollback plan manager let aim friday release,q3 launch planning backend api ready designer completes ui wednesday dev set staging tuesday sends deployment doc wednesday qa start thursday target release friday
+295,"Tom: Budget review time. We're 15% over on cloud costs.
+Lisa: That's mainly from the new ML training jobs.
+Tom: Lisa, can you audit the compute usage by Friday?
+Lisa: Sure. I think we can cut 20% by using spot instances.
+Tom: Please submit the cost reduction plan by next Monday.
+Lisa: I'll coordinate with the DevOps team as well.
+Tom: DevOps, please implement the changes within two weeks.
+DevOps: Understood. We'll start with non-critical workloads first.",Cloud costs are 15% over budget due to ML training. Lisa will audit compute usage by Friday and submit cost reduction plan by Monday. DevOps will implement changes within two weeks.,tom budget review time we re 15 over on cloud costs lisa that s mainly from the new ml training jobs tom lisa can you audit the compute usage by friday lisa sure i think we can cut 20 by using spot instances tom please submit the cost reduction plan by next monday lisa i ll coordinate with the devops team as well tom devops please implement the changes within two weeks devops understood we ll start with non critical workloads first,cloud costs are 15 over budget due to ml training lisa will audit compute usage by friday and submit cost reduction plan by monday devops will implement changes within two weeks,tom budget review time 15 cloud cost lisa mainly new ml training job tom lisa audit compute usage friday lisa sure think cut 20 using spot instance tom please submit cost reduction plan next monday lisa coordinate devops team well tom devops please implement change within two week devops understood start non critical workload first,cloud cost 15 budget due ml training lisa audit compute usage friday submit cost reduction plan monday devops implement change within two week
+296,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+297,"Director: Product roadmap review for next quarter.
+PM: We have three main features planned.
+Director: What's the priority order?
+PM: First is the mobile app, then analytics dashboard, then API v2.
+Director: When does mobile app development start?
+PM: Next Monday. Estimated 6 weeks to complete.
+Director: PM, please share the detailed timeline with all teams by Thursday.
+PM: I'll also schedule kickoff meetings for each feature.
+Director: Good. Let's review progress every two weeks.","Q3 product roadmap: mobile app (starting Monday, 6 weeks), analytics dashboard, then API v2. PM will share detailed timeline with all teams by Thursday and schedule kickoff meetings. Bi-weekly progress reviews.",director product roadmap review for next quarter pm we have three main features planned director what s the priority order pm first is the mobile app then analytics dashboard then api v2 director when does mobile app development start pm next monday estimated 6 weeks to complete director pm please share the detailed timeline with all teams by thursday pm i ll also schedule kickoff meetings for each feature director good let s review progress every two weeks,q3 product roadmap mobile app starting monday 6 weeks analytics dashboard then api v2 pm will share detailed timeline with all teams by thursday and schedule kickoff meetings bi weekly progress reviews,director product roadmap review next quarter pm three main feature planned director priority order pm first mobile app analytics dashboard api v2 director mobile app development start pm next monday estimated week complete director pm please share detailed timeline team thursday pm also schedule kickoff meeting feature director good let review progress every two week,q3 product roadmap mobile app starting monday week analytics dashboard api v2 pm share detailed timeline team thursday schedule kickoff meeting bi weekly progress review
+298,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+299,"HR: Annual performance review process starts next week.
+Employee1: What's the deadline for self-assessments?
+HR: Please submit your self-assessment by next Friday.
+Employee2: Will managers have access before we submit?
+HR: No, managers see them only after submission.
+Employee1: How long does the review process take?
+HR: About two weeks. Final feedback by end of month.
+HR: Managers, please complete your reviews by the 25th.",Annual performance reviews start next week. Employees submit self-assessments by Friday with project highlights. Managers complete reviews by the 25th. Process takes two weeks with final feedback by end of month.,hr annual performance review process starts next week employee1 what s the deadline for self assessments hr please submit your self assessment by next friday employee2 will managers have access before we submit hr no managers see them only after submission employee1 how long does the review process take hr about two weeks final feedback by end of month hr managers please complete your reviews by the 25th,annual performance reviews start next week employees submit self assessments by friday with project highlights managers complete reviews by the 25th process takes two weeks with final feedback by end of month,hr annual performance review process start next week employee1 deadline self assessment hr please submit self assessment next friday employee2 manager access submit hr manager see submission employee1 long review process take hr two week final feedback end month hr manager please complete review 25th,annual performance review start next week employee submit self assessment friday project highlight manager complete review 25th process take two week final feedback end month
+300,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+301,"Manager: We need to discuss the Q3 launch timeline.
+Dev: The backend API is ready. We just need frontend integration.
+Designer: I'll complete the UI components by Wednesday.
+Manager: Good. QA team needs to start testing by Thursday.
+QA: We'll need the staging environment set up first.
+Dev: I'll set up staging by Tuesday evening.
+Manager: Dev, please send deployment docs to QA by Wednesday.
+Dev: Got it. I'll also prepare the rollback plan.
+Manager: Let's aim for a Friday release then.",Q3 launch planning. Backend API ready. Designer completes UI by Wednesday. Dev sets up staging by Tuesday and sends deployment docs by Wednesday. QA starts Thursday. Target release Friday.,manager we need to discuss the q3 launch timeline dev the backend api is ready we just need frontend integration designer i ll complete the ui components by wednesday manager good qa team needs to start testing by thursday qa we ll need the staging environment set up first dev i ll set up staging by tuesday evening manager dev please send deployment docs to qa by wednesday dev got it i ll also prepare the rollback plan manager let s aim for a friday release then,q3 launch planning backend api ready designer completes ui by wednesday dev sets up staging by tuesday and sends deployment docs by wednesday qa starts thursday target release friday,manager need discus q3 launch timeline dev backend api ready need frontend integration designer complete ui component wednesday manager good qa team need start testing thursday qa need staging environment set first dev set staging tuesday evening manager dev please send deployment doc qa wednesday dev got also prepare rollback plan manager let aim friday release,q3 launch planning backend api ready designer completes ui wednesday dev set staging tuesday sends deployment doc wednesday qa start thursday target release friday
+302,"CEO: Q4 strategy session. Top priorities?
+CTO: Completing the mobile app and improving reliability.
+CFO: We need to cut operational costs by 10%.
+CEO: CTO, when can the mobile app launch?
+CTO: We're targeting November 15th.
+CEO: CFO, present the cost reduction plan next week.
+CFO: Ready by Tuesday.
+CTO: I need budget approval for new server infrastructure.
+CEO: Submit the proposal by end of week.","Q4 strategy: mobile app launches November 15th, 10% cost reduction target. CFO presents cost reduction plan Tuesday. CTO submits infrastructure proposal by end of week.",ceo q4 strategy session top priorities cto completing the mobile app and improving reliability cfo we need to cut operational costs by 10 ceo cto when can the mobile app launch cto we re targeting november 15th ceo cfo present the cost reduction plan next week cfo ready by tuesday cto i need budget approval for new server infrastructure ceo submit the proposal by end of week,q4 strategy mobile app launches november 15th 10 cost reduction target cfo presents cost reduction plan tuesday cto submits infrastructure proposal by end of week,ceo q4 strategy session top priority cto completing mobile app improving reliability cfo need cut operational cost 10 ceo cto mobile app launch cto targeting november 15th ceo cfo present cost reduction plan next week cfo ready tuesday cto need budget approval new server infrastructure ceo submit proposal end week,q4 strategy mobile app launch november 15th 10 cost reduction target cfo present cost reduction plan tuesday cto submits infrastructure proposal end week
+303,"Tom: Budget review time. We're 15% over on cloud costs.
+Lisa: That's mainly from the new ML training jobs.
+Tom: Lisa, can you audit the compute usage by Friday?
+Lisa: Sure. I think we can cut 20% by using spot instances.
+Tom: Please submit the cost reduction plan by next Monday.
+Lisa: I'll coordinate with the DevOps team as well.
+Tom: DevOps, please implement the changes within two weeks.
+DevOps: Understood. We'll start with non-critical workloads first.",Cloud costs are 15% over budget due to ML training. Lisa will audit compute usage by Friday and submit cost reduction plan by Monday. DevOps will implement changes within two weeks.,tom budget review time we re 15 over on cloud costs lisa that s mainly from the new ml training jobs tom lisa can you audit the compute usage by friday lisa sure i think we can cut 20 by using spot instances tom please submit the cost reduction plan by next monday lisa i ll coordinate with the devops team as well tom devops please implement the changes within two weeks devops understood we ll start with non critical workloads first,cloud costs are 15 over budget due to ml training lisa will audit compute usage by friday and submit cost reduction plan by monday devops will implement changes within two weeks,tom budget review time 15 cloud cost lisa mainly new ml training job tom lisa audit compute usage friday lisa sure think cut 20 using spot instance tom please submit cost reduction plan next monday lisa coordinate devops team well tom devops please implement change within two week devops understood start non critical workload first,cloud cost 15 budget due ml training lisa audit compute usage friday submit cost reduction plan monday devops implement change within two week
+304,"Lead: Code review session for the new authentication system.
+Dev: I used JWT tokens with 24-hour expiry.
+Lead: Good choice. What about refresh tokens?
+Dev: Implemented with 7-day expiry and rotation.
+Lead: Perfect. Please add unit tests by tomorrow.
+Dev: I'll also add integration tests by end of week.
+Lead: Can you document the API endpoints by Friday?
+Dev: Yes, I'll use Swagger for documentation.","Code review of authentication system using JWT tokens. Refresh tokens implemented with 7-day expiry. Dev will add unit tests by tomorrow, integration tests by end of week, and API documentation using Swagger by Friday.",lead code review session for the new authentication system dev i used jwt tokens with 24 hour expiry lead good choice what about refresh tokens dev implemented with 7 day expiry and rotation lead perfect please add unit tests by tomorrow dev i ll also add integration tests by end of week lead can you document the api endpoints by friday dev yes i ll use swagger for documentation,code review of authentication system using jwt tokens refresh tokens implemented with 7 day expiry dev will add unit tests by tomorrow integration tests by end of week and api documentation using swagger by friday,lead code review session new authentication system dev used jwt token 24 hour expiry lead good choice refresh token dev implemented day expiry rotation lead perfect please add unit test tomorrow dev also add integration test end week lead document api endpoint friday dev yes use swagger documentation,code review authentication system using jwt token refresh token implemented day expiry dev add unit test tomorrow integration test end week api documentation using swagger friday
+305,"Director: Product roadmap review for next quarter.
+PM: We have three main features planned.
+Director: What's the priority order?
+PM: First is the mobile app, then analytics dashboard, then API v2.
+Director: When does mobile app development start?
+PM: Next Monday. Estimated 6 weeks to complete.
+Director: PM, please share the detailed timeline with all teams by Thursday.
+PM: I'll also schedule kickoff meetings for each feature.
+Director: Good. Let's review progress every two weeks.","Q3 product roadmap: mobile app (starting Monday, 6 weeks), analytics dashboard, then API v2. PM will share detailed timeline with all teams by Thursday and schedule kickoff meetings. Bi-weekly progress reviews.",director product roadmap review for next quarter pm we have three main features planned director what s the priority order pm first is the mobile app then analytics dashboard then api v2 director when does mobile app development start pm next monday estimated 6 weeks to complete director pm please share the detailed timeline with all teams by thursday pm i ll also schedule kickoff meetings for each feature director good let s review progress every two weeks,q3 product roadmap mobile app starting monday 6 weeks analytics dashboard then api v2 pm will share detailed timeline with all teams by thursday and schedule kickoff meetings bi weekly progress reviews,director product roadmap review next quarter pm three main feature planned director priority order pm first mobile app analytics dashboard api v2 director mobile app development start pm next monday estimated week complete director pm please share detailed timeline team thursday pm also schedule kickoff meeting feature director good let review progress every two week,q3 product roadmap mobile app starting monday week analytics dashboard api v2 pm share detailed timeline team thursday schedule kickoff meeting bi weekly progress review
+306,"Manager: We need to discuss the Q3 launch timeline.
+Dev: The backend API is ready. We just need frontend integration.
+Designer: I'll complete the UI components by Wednesday.
+Manager: Good. QA team needs to start testing by Thursday.
+QA: We'll need the staging environment set up first.
+Dev: I'll set up staging by Tuesday evening.
+Manager: Dev, please send deployment docs to QA by Wednesday.
+Dev: Got it. I'll also prepare the rollback plan.
+Manager: Let's aim for a Friday release then.",Q3 launch planning. Backend API ready. Designer completes UI by Wednesday. Dev sets up staging by Tuesday and sends deployment docs by Wednesday. QA starts Thursday. Target release Friday.,manager we need to discuss the q3 launch timeline dev the backend api is ready we just need frontend integration designer i ll complete the ui components by wednesday manager good qa team needs to start testing by thursday qa we ll need the staging environment set up first dev i ll set up staging by tuesday evening manager dev please send deployment docs to qa by wednesday dev got it i ll also prepare the rollback plan manager let s aim for a friday release then,q3 launch planning backend api ready designer completes ui by wednesday dev sets up staging by tuesday and sends deployment docs by wednesday qa starts thursday target release friday,manager need discus q3 launch timeline dev backend api ready need frontend integration designer complete ui component wednesday manager good qa team need start testing thursday qa need staging environment set first dev set staging tuesday evening manager dev please send deployment doc qa wednesday dev got also prepare rollback plan manager let aim friday release,q3 launch planning backend api ready designer completes ui wednesday dev set staging tuesday sends deployment doc wednesday qa start thursday target release friday
+307,"CEO: Q4 strategy session. Top priorities?
+CTO: Completing the mobile app and improving reliability.
+CFO: We need to cut operational costs by 10%.
+CEO: CTO, when can the mobile app launch?
+CTO: We're targeting November 15th.
+CEO: CFO, present the cost reduction plan next week.
+CFO: Ready by Tuesday.
+CTO: I need budget approval for new server infrastructure.
+CEO: Submit the proposal by end of week.","Q4 strategy: mobile app launches November 15th, 10% cost reduction target. CFO presents cost reduction plan Tuesday. CTO submits infrastructure proposal by end of week.",ceo q4 strategy session top priorities cto completing the mobile app and improving reliability cfo we need to cut operational costs by 10 ceo cto when can the mobile app launch cto we re targeting november 15th ceo cfo present the cost reduction plan next week cfo ready by tuesday cto i need budget approval for new server infrastructure ceo submit the proposal by end of week,q4 strategy mobile app launches november 15th 10 cost reduction target cfo presents cost reduction plan tuesday cto submits infrastructure proposal by end of week,ceo q4 strategy session top priority cto completing mobile app improving reliability cfo need cut operational cost 10 ceo cto mobile app launch cto targeting november 15th ceo cfo present cost reduction plan next week cfo ready tuesday cto need budget approval new server infrastructure ceo submit proposal end week,q4 strategy mobile app launch november 15th 10 cost reduction target cfo present cost reduction plan tuesday cto submits infrastructure proposal end week
+308,"PM: Sprint planning for Sprint 12. We have 40 story points.
+Dev1: I can take the payment integration — 13 points.
+Dev2: I'll handle the notification system, 8 points.
+PM: Who can take the reporting module?
+Dev1: I can do it after payment integration, done by Friday.
+PM: Dev2, please also fix the login bug — 5 points.
+Dev2: Sure, I'll start with the bug fix tomorrow morning.","Sprint 12 planning with 40 story points. Dev1 takes payment integration (13pts) and reporting module. Dev2 handles notification system (8pts) and login bug fix (5pts, starting tomorrow).",pm sprint planning for sprint 12 we have 40 story points dev1 i can take the payment integration 13 points dev2 i ll handle the notification system 8 points pm who can take the reporting module dev1 i can do it after payment integration done by friday pm dev2 please also fix the login bug 5 points dev2 sure i ll start with the bug fix tomorrow morning,sprint 12 planning with 40 story points dev1 takes payment integration 13pts and reporting module dev2 handles notification system 8pts and login bug fix 5pts starting tomorrow,pm sprint planning sprint 12 40 story point dev1 take payment integration 13 point dev2 handle notification system point pm take reporting module dev1 payment integration done friday pm dev2 please also fix login bug point dev2 sure start bug fix tomorrow morning,sprint 12 planning 40 story point dev1 take payment integration 13pts reporting module dev2 handle notification system 8pts login bug fix 5pts starting tomorrow
+309,"Alice: Marketing campaign review. How are the numbers?
+Marketer: Email open rate is up 12% this week.
+Alice: What about social media?
+Marketer: Instagram engagement dropped 5%. We need new content.
+Alice: Can you create a new content calendar by Thursday?
+Marketer: Yes, I'll focus on video content.
+Alice: Please also send the weekly report to stakeholders by Friday.
+Marketer: Will do. Should I include the competitor analysis?
+Alice: Yes, please include it.",Email open rate up 12%. Instagram dropped 5%. Marketer will create content calendar by Thursday focusing on video and send weekly report with competitor analysis to stakeholders by Friday.,alice marketing campaign review how are the numbers marketer email open rate is up 12 this week alice what about social media marketer instagram engagement dropped 5 we need new content alice can you create a new content calendar by thursday marketer yes i ll focus on video content alice please also send the weekly report to stakeholders by friday marketer will do should i include the competitor analysis alice yes please include it,email open rate up 12 instagram dropped 5 marketer will create content calendar by thursday focusing on video and send weekly report with competitor analysis to stakeholders by friday,alice marketing campaign review number marketer email open rate 12 week alice social medium marketer instagram engagement dropped need new content alice create new content calendar thursday marketer yes focus video content alice please also send weekly report stakeholder friday marketer include competitor analysis alice yes please include,email open rate 12 instagram dropped marketer create content calendar thursday focusing video send weekly report competitor analysis stakeholder friday
+310,"Alice: Marketing campaign review. How are the numbers?
+Marketer: Email open rate is up 12% this week.
+Alice: What about social media?
+Marketer: Instagram engagement dropped 5%. We need new content.
+Alice: Can you create a new content calendar by Thursday?
+Marketer: Yes, I'll focus on video content.
+Alice: Please also send the weekly report to stakeholders by Friday.
+Marketer: Will do. Should I include the competitor analysis?
+Alice: Yes, please include it.",Email open rate up 12%. Instagram dropped 5%. Marketer will create content calendar by Thursday focusing on video and send weekly report with competitor analysis to stakeholders by Friday.,alice marketing campaign review how are the numbers marketer email open rate is up 12 this week alice what about social media marketer instagram engagement dropped 5 we need new content alice can you create a new content calendar by thursday marketer yes i ll focus on video content alice please also send the weekly report to stakeholders by friday marketer will do should i include the competitor analysis alice yes please include it,email open rate up 12 instagram dropped 5 marketer will create content calendar by thursday focusing on video and send weekly report with competitor analysis to stakeholders by friday,alice marketing campaign review number marketer email open rate 12 week alice social medium marketer instagram engagement dropped need new content alice create new content calendar thursday marketer yes focus video content alice please also send weekly report stakeholder friday marketer include competitor analysis alice yes please include,email open rate 12 instagram dropped marketer create content calendar thursday focusing video send weekly report competitor analysis stakeholder friday
+311,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+312,"HR: Annual performance review process starts next week.
+Employee1: What's the deadline for self-assessments?
+HR: Please submit your self-assessment by next Friday.
+Employee2: Will managers have access before we submit?
+HR: No, managers see them only after submission.
+Employee1: How long does the review process take?
+HR: About two weeks. Final feedback by end of month.
+HR: Managers, please complete your reviews by the 25th.",Annual performance reviews start next week. Employees submit self-assessments by Friday with project highlights. Managers complete reviews by the 25th. Process takes two weeks with final feedback by end of month.,hr annual performance review process starts next week employee1 what s the deadline for self assessments hr please submit your self assessment by next friday employee2 will managers have access before we submit hr no managers see them only after submission employee1 how long does the review process take hr about two weeks final feedback by end of month hr managers please complete your reviews by the 25th,annual performance reviews start next week employees submit self assessments by friday with project highlights managers complete reviews by the 25th process takes two weeks with final feedback by end of month,hr annual performance review process start next week employee1 deadline self assessment hr please submit self assessment next friday employee2 manager access submit hr manager see submission employee1 long review process take hr two week final feedback end month hr manager please complete review 25th,annual performance review start next week employee submit self assessment friday project highlight manager complete review 25th process take two week final feedback end month
+313,"Director: Product roadmap review for next quarter.
+PM: We have three main features planned.
+Director: What's the priority order?
+PM: First is the mobile app, then analytics dashboard, then API v2.
+Director: When does mobile app development start?
+PM: Next Monday. Estimated 6 weeks to complete.
+Director: PM, please share the detailed timeline with all teams by Thursday.
+PM: I'll also schedule kickoff meetings for each feature.
+Director: Good. Let's review progress every two weeks.","Q3 product roadmap: mobile app (starting Monday, 6 weeks), analytics dashboard, then API v2. PM will share detailed timeline with all teams by Thursday and schedule kickoff meetings. Bi-weekly progress reviews.",director product roadmap review for next quarter pm we have three main features planned director what s the priority order pm first is the mobile app then analytics dashboard then api v2 director when does mobile app development start pm next monday estimated 6 weeks to complete director pm please share the detailed timeline with all teams by thursday pm i ll also schedule kickoff meetings for each feature director good let s review progress every two weeks,q3 product roadmap mobile app starting monday 6 weeks analytics dashboard then api v2 pm will share detailed timeline with all teams by thursday and schedule kickoff meetings bi weekly progress reviews,director product roadmap review next quarter pm three main feature planned director priority order pm first mobile app analytics dashboard api v2 director mobile app development start pm next monday estimated week complete director pm please share detailed timeline team thursday pm also schedule kickoff meeting feature director good let review progress every two week,q3 product roadmap mobile app starting monday week analytics dashboard api v2 pm share detailed timeline team thursday schedule kickoff meeting bi weekly progress review
+314,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+315,"Manager: We need to discuss the Q3 launch timeline.
+Dev: The backend API is ready. We just need frontend integration.
+Designer: I'll complete the UI components by Wednesday.
+Manager: Good. QA team needs to start testing by Thursday.
+QA: We'll need the staging environment set up first.
+Dev: I'll set up staging by Tuesday evening.
+Manager: Dev, please send deployment docs to QA by Wednesday.
+Dev: Got it. I'll also prepare the rollback plan.
+Manager: Let's aim for a Friday release then.",Q3 launch planning. Backend API ready. Designer completes UI by Wednesday. Dev sets up staging by Tuesday and sends deployment docs by Wednesday. QA starts Thursday. Target release Friday.,manager we need to discuss the q3 launch timeline dev the backend api is ready we just need frontend integration designer i ll complete the ui components by wednesday manager good qa team needs to start testing by thursday qa we ll need the staging environment set up first dev i ll set up staging by tuesday evening manager dev please send deployment docs to qa by wednesday dev got it i ll also prepare the rollback plan manager let s aim for a friday release then,q3 launch planning backend api ready designer completes ui by wednesday dev sets up staging by tuesday and sends deployment docs by wednesday qa starts thursday target release friday,manager need discus q3 launch timeline dev backend api ready need frontend integration designer complete ui component wednesday manager good qa team need start testing thursday qa need staging environment set first dev set staging tuesday evening manager dev please send deployment doc qa wednesday dev got also prepare rollback plan manager let aim friday release,q3 launch planning backend api ready designer completes ui wednesday dev set staging tuesday sends deployment doc wednesday qa start thursday target release friday
+316,"HR: Annual performance review process starts next week.
+Employee1: What's the deadline for self-assessments?
+HR: Please submit your self-assessment by next Friday.
+Employee2: Will managers have access before we submit?
+HR: No, managers see them only after submission.
+Employee1: How long does the review process take?
+HR: About two weeks. Final feedback by end of month.
+HR: Managers, please complete your reviews by the 25th.",Annual performance reviews start next week. Employees submit self-assessments by Friday with project highlights. Managers complete reviews by the 25th. Process takes two weeks with final feedback by end of month.,hr annual performance review process starts next week employee1 what s the deadline for self assessments hr please submit your self assessment by next friday employee2 will managers have access before we submit hr no managers see them only after submission employee1 how long does the review process take hr about two weeks final feedback by end of month hr managers please complete your reviews by the 25th,annual performance reviews start next week employees submit self assessments by friday with project highlights managers complete reviews by the 25th process takes two weeks with final feedback by end of month,hr annual performance review process start next week employee1 deadline self assessment hr please submit self assessment next friday employee2 manager access submit hr manager see submission employee1 long review process take hr two week final feedback end month hr manager please complete review 25th,annual performance review start next week employee submit self assessment friday project highlight manager complete review 25th process take two week final feedback end month
+317,"PM: Sprint planning for Sprint 12. We have 40 story points.
+Dev1: I can take the payment integration — 13 points.
+Dev2: I'll handle the notification system, 8 points.
+PM: Who can take the reporting module?
+Dev1: I can do it after payment integration, done by Friday.
+PM: Dev2, please also fix the login bug — 5 points.
+Dev2: Sure, I'll start with the bug fix tomorrow morning.","Sprint 12 planning with 40 story points. Dev1 takes payment integration (13pts) and reporting module. Dev2 handles notification system (8pts) and login bug fix (5pts, starting tomorrow).",pm sprint planning for sprint 12 we have 40 story points dev1 i can take the payment integration 13 points dev2 i ll handle the notification system 8 points pm who can take the reporting module dev1 i can do it after payment integration done by friday pm dev2 please also fix the login bug 5 points dev2 sure i ll start with the bug fix tomorrow morning,sprint 12 planning with 40 story points dev1 takes payment integration 13pts and reporting module dev2 handles notification system 8pts and login bug fix 5pts starting tomorrow,pm sprint planning sprint 12 40 story point dev1 take payment integration 13 point dev2 handle notification system point pm take reporting module dev1 payment integration done friday pm dev2 please also fix login bug point dev2 sure start bug fix tomorrow morning,sprint 12 planning 40 story point dev1 take payment integration 13pts reporting module dev2 handle notification system 8pts login bug fix 5pts starting tomorrow
+318,"Alice: Good morning everyone. Let's start the weekly sync.
+Bob: Morning! I finished the login module yesterday.
+Alice: Great. Sara, how's the dashboard coming along?
+Sara: It's about 80% done. I need to fix a bug in the charts.
+Alice: Bob, can you review Sara's code by end of day?
+Bob: Sure, I'll do that this afternoon.
+Alice: Sara, please send the updated mockups to the team by tomorrow.
+Sara: Will do. I'll also document the API changes.
+Alice: Perfect. Let's meet again Friday to review progress.",Bob completed login module. Sara is 80% done with dashboard. Bob will review Sara's code by end of day. Sara will send mockups tomorrow and document API changes. Next meeting on Friday.,alice good morning everyone let s start the weekly sync bob morning i finished the login module yesterday alice great sara how s the dashboard coming along sara it s about 80 done i need to fix a bug in the charts alice bob can you review sara s code by end of day bob sure i ll do that this afternoon alice sara please send the updated mockups to the team by tomorrow sara will do i ll also document the api changes alice perfect let s meet again friday to review progress,bob completed login module sara is 80 done with dashboard bob will review sara s code by end of day sara will send mockups tomorrow and document api changes next meeting on friday,alice good morning everyone let start weekly sync bob morning finished login module yesterday alice great sara dashboard coming along sara 80 done need fix bug chart alice bob review sara code end day bob sure afternoon alice sara please send updated mockups team tomorrow sara also document api change alice perfect let meet friday review progress,bob completed login module sara 80 done dashboard bob review sara code end day sara send mockups tomorrow document api change next meeting friday
+319,"Sarah: Can everyone join the client call at 3pm today?
+Mike: I have a conflict at 3. Can we do 3:30?
+Sarah: Let me check with the client.
+John: 3:30 works for me.
+Sarah: Client confirmed 3:30 is fine.
+Mike: Great. I'll prepare the demo slides by then.
+Sarah: John, can you handle the technical questions?
+John: Yes, I'll review the requirements doc before the call.
+Sarah: Mike, please send the agenda to the client by 2pm.
+Mike: Will do.",Client call rescheduled to 3:30pm. Mike prepares demo slides and sends agenda by 2pm. John handles technical questions after reviewing requirements doc.,sarah can everyone join the client call at 3pm today mike i have a conflict at 3 can we do 3 30 sarah let me check with the client john 3 30 works for me sarah client confirmed 3 30 is fine mike great i ll prepare the demo slides by then sarah john can you handle the technical questions john yes i ll review the requirements doc before the call sarah mike please send the agenda to the client by 2pm mike will do,client call rescheduled to 3 30pm mike prepares demo slides and sends agenda by 2pm john handles technical questions after reviewing requirements doc,sarah everyone join client call 3pm today mike conflict 30 sarah let check client john 30 work sarah client confirmed 30 fine mike great prepare demo slide sarah john handle technical question john yes review requirement doc call sarah mike please send agenda client 2pm mike,client call rescheduled 30pm mike prepares demo slide sends agenda 2pm john handle technical question reviewing requirement doc
+320,"CEO: Q4 strategy session. Top priorities?
+CTO: Completing the mobile app and improving reliability.
+CFO: We need to cut operational costs by 10%.
+CEO: CTO, when can the mobile app launch?
+CTO: We're targeting November 15th.
+CEO: CFO, present the cost reduction plan next week.
+CFO: Ready by Tuesday.
+CTO: I need budget approval for new server infrastructure.
+CEO: Submit the proposal by end of week.","Q4 strategy: mobile app launches November 15th, 10% cost reduction target. CFO presents cost reduction plan Tuesday. CTO submits infrastructure proposal by end of week.",ceo q4 strategy session top priorities cto completing the mobile app and improving reliability cfo we need to cut operational costs by 10 ceo cto when can the mobile app launch cto we re targeting november 15th ceo cfo present the cost reduction plan next week cfo ready by tuesday cto i need budget approval for new server infrastructure ceo submit the proposal by end of week,q4 strategy mobile app launches november 15th 10 cost reduction target cfo presents cost reduction plan tuesday cto submits infrastructure proposal by end of week,ceo q4 strategy session top priority cto completing mobile app improving reliability cfo need cut operational cost 10 ceo cto mobile app launch cto targeting november 15th ceo cfo present cost reduction plan next week cfo ready tuesday cto need budget approval new server infrastructure ceo submit proposal end week,q4 strategy mobile app launch november 15th 10 cost reduction target cfo present cost reduction plan tuesday cto submits infrastructure proposal end week
