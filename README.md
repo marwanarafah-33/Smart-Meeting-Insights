@@ -1,4 +1,4 @@
-# 🗒️ AI Dialogue Analyzer — NLP Course Project
+# 🗒️ AI Dialogue Analyzer — NLP  Project
 
 An end-to-end NLP application that analyzes any dialogue and outputs:
 - ✅ A concise **summary**
@@ -106,4 +106,3 @@ Evaluation plot saved to `models/training_results.png`.
 
 ---
 
-*Built with: scikit-learn · NLTK · gensim · Streamlit · SAMSum dataset*
